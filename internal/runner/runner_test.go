@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/unclebob/mutate4go/internal/cli"
-	"github.com/unclebob/mutate4go/internal/gocache"
+	"github.com/rwrz/mutate4go/internal/cli"
+	"github.com/rwrz/mutate4go/internal/gocache"
 )
 
 // The runner points GOCACHEPROG at os.Executable(), which under go test is

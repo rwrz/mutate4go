@@ -16,12 +16,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/unclebob/mutate4go/internal/cli"
-	"github.com/unclebob/mutate4go/internal/coverage"
-	"github.com/unclebob/mutate4go/internal/gocache"
-	"github.com/unclebob/mutate4go/internal/manifest"
-	"github.com/unclebob/mutate4go/internal/mutations"
-	"github.com/unclebob/mutate4go/internal/schemata"
+	"github.com/rwrz/mutate4go/internal/cli"
+	"github.com/rwrz/mutate4go/internal/coverage"
+	"github.com/rwrz/mutate4go/internal/gocache"
+	"github.com/rwrz/mutate4go/internal/manifest"
+	"github.com/rwrz/mutate4go/internal/mutations"
+	"github.com/rwrz/mutate4go/internal/schemata"
 )
 
 const (

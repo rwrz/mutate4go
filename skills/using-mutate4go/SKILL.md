@@ -14,13 +14,13 @@ Mutation testing for Go. Mutates source code systematically, runs tests against 
 Run from the root of a Go module:
 
 ```bash
-go run github.com/unclebob/mutate4go/cmd/mutate4go@latest path/to/file.go
+go run github.com/rwrz/mutate4go/cmd/mutate4go@latest path/to/file.go
 ```
 
 Or install it:
 
 ```bash
-go install github.com/unclebob/mutate4go/cmd/mutate4go@latest
+go install github.com/rwrz/mutate4go/cmd/mutate4go@latest
 mutate4go path/to/file.go
 ```
 

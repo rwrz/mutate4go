@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/unclebob/mutate4go/internal/mutations"
+	"github.com/rwrz/mutate4go/internal/mutations"
 )
 
 func TestEmbedExtractAndStrip(t *testing.T) {

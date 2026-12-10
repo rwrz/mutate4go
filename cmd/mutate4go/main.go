@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/unclebob/mutate4go/internal/cli"
-	"github.com/unclebob/mutate4go/internal/gocache"
-	"github.com/unclebob/mutate4go/internal/runner"
+	"github.com/rwrz/mutate4go/internal/cli"
+	"github.com/rwrz/mutate4go/internal/gocache"
+	"github.com/rwrz/mutate4go/internal/runner"
 )
 
 func main() {

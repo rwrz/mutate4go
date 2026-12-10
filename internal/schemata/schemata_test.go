@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/unclebob/mutate4go/internal/mutations"
+	"github.com/rwrz/mutate4go/internal/mutations"
 )
 
 const sample = `package main

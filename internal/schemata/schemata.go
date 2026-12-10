@@ -13,7 +13,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/unclebob/mutate4go/internal/mutations"
+	"github.com/rwrz/mutate4go/internal/mutations"
 )
 
 const EnvVar = "MUTATE4GO_MUTANT"
